@@ -1,6 +1,7 @@
 import { Provider } from "@/components/ui/provider"
 import { Box, Heading } from '@chakra-ui/react'
 import { Stack, Text } from "@chakra-ui/react"
+import LifterInfo from "./components/MainComponents/LifterInfo"
 
 function App() {
 
@@ -17,6 +18,7 @@ function App() {
               to pull for the win in deadlifts!
             </Text>
           </Box>
+          <LifterInfo/>
         </Box>
       </Provider>
     </>
